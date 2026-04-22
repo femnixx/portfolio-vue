@@ -71,39 +71,39 @@
 import { ref } from 'vue'
 
 const resume = ref({
-  name: "Surya Pradipta", 
-  location: "Malang, Indonesia", 
-  email: "Suryapradipta06@gmail.com", 
-  summary: "Full-stack developer with experience shipping mobile and web apps end-to-end, skilled in frontend, backend, API design, and UI/UX collaboration.", 
+  name: "Surya Pradipta", // [cite: 1]
+  location: "Malang, Indonesia", // [cite: 3]
+  email: "Suryapradipta06@gmail.com", // [cite: 3]
+  summary: "Full-stack developer with experience shipping mobile and web apps end-to-end, skilled in frontend, backend, API design, and UI/UX collaboration.", // [cite: 2]
   experience: [
     {
-      company: "RAION Community, Indonesia", 
-      role: "Application Programmer", 
-      period: "July 2025", 
+      company: "RAION Community, Indonesia", // [cite: 5]
+      role: "Application Programmer", // [cite: 5]
+      period: "July 2025", // [cite: 5]
       highlights: [
-        "Developed Jaganalar, an educational application, in 1 week, implementing both frontend & backend independently.", 
-        "Integrated AI-based features for user feedback, question generation, and content evaluation.", 
-        "Designed a level progression system to help users differentiate fake vs. real news." 
+        "Developed Jaganalar, an educational application, in 1 week, implementing both frontend & backend independently.", // 
+        "Integrated AI-based features for user feedback, question generation, and content evaluation.", // [cite: 7]
+        "Designed a level progression system to help users differentiate fake vs. real news." // [cite: 8]
       ]
     },
     {
-      company: "RAION Community, Indonesia", 
-      role: "Application Programmer", 
-      period: "Feb 2024 - March 2024", 
+      company: "RAION Community, Indonesia", // [cite: 10]
+      role: "Application Programmer", // [cite: 10]
+      period: "Feb 2024 - March 2024", // [cite: 10]
       highlights: [
-        "Built full-stack mobile applications (Sigma, Siaga Malang) in a 2-person team.",
-        "Developed real-time reporting, AI analytics, and emergency call integration.", 
-        "Collaborated with designers to ensure app stability and smooth delivery." 
+        "Built full-stack mobile applications (Sigma, Siaga Malang) in a 2-person team.", // [cite: 12]
+        "Developed real-time reporting, AI analytics, and emergency call integration.", // [cite: 13]
+        "Collaborated with designers to ensure app stability and smooth delivery." // [cite: 15]
       ]
     },
     {
-      company: "Freelance", 
-      role: "Frontend & Backend Developer", 
-      period: "April 2024", 
+      company: "Freelance", // [cite: 16]
+      role: "Frontend & Backend Developer", // [cite: 16]
+      period: "April 2024", // [cite: 17]
       highlights: [
-        "Built MoneyMate, a custom budgeting web-application.",
-        "Designed and developed the backend API with complete technical documentation.",
-        "Contributed to high-fidelity Figma designs to refine UI/UX flow." 
+        "Built MoneyMate, a custom budgeting web-application.", // [cite: 18]
+        "Designed and developed the backend API with complete technical documentation.", // [cite: 20]
+        "Contributed to high-fidelity Figma designs to refine UI/UX flow." // [cite: 19]
       ]
     }
   ],
@@ -111,6 +111,6 @@ const resume = ref({
     "Laravel", "React", "Next.js", "Node.js", 
     "Kotlin", "Flutter", "SQL", "MongoDB", 
     "Python", "Java", "Firebase", "AWS"
-  ] 
+  ] // [cite: 23, 24, 25, 26, 27, 30, 31, 32, 34, 36]
 })
 </script>
